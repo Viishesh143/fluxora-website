@@ -1,0 +1,4 @@
+import React from 'react';
+import Navbar from './Navbar.jsx';
+import Hero from './Hero.jsx';
+export default function App(){return <><Navbar/><Hero/><section className="closing" id="capabilities"><div className="shell closing-inner"><p className="eyebrow">Built for what’s next</p><h2>Technology should feel<br/>more <em>human.</em></h2><p>Ideas become meaningful when they make life a little better. That’s the thinking behind everything we do.</p><a id="contact" href="mailto:hello@fluxora.studio">Start a conversation <span>↗</span></a></div></section><footer className="footer"><div className="shell footer-inner"><span>© {new Date().getFullYear()} Fluxora. All rights reserved.</span><span className="creator-credit">Designed &amp; Built with <span aria-label="love">♥</span> by <strong>Viraj</strong></span><a href="#top">Back to top ↑</a></div></footer></>}
